@@ -1,0 +1,19 @@
+# Zoho CLI configuration
+# Copy this to ~/.config/zoho-cli/config.yaml
+# Or run 'zoho-cli init' for interactive setup.
+#
+# Alternatively, set environment variables (they override this file):
+#   ZOHO_CLIENT_ID, ZOHO_CLIENT_SECRET, ZOHO_REFRESH_TOKEN, ZOHO_PORTAL_ID
+
+portal_id: ""
+portal_name: ""
+client_id: ""
+client_secret: ""
+refresh_token: ""
+api_base: "https://projectsapi.zoho.eu"
+auth_base: "https://accounts.zoho.eu"
+
+# default_user_id: "12345678"
+# default_user_name: "John Doe"
+
+# locked: true
